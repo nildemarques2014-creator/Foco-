@@ -1,0 +1,2 @@
+# Foco-
+Foque em tudo.
